@@ -1,0 +1,1 @@
+average_bit_count=average_bit_count+differing_bits_count
